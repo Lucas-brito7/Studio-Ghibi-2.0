@@ -1,0 +1,1 @@
+# Studio-Ghibi-2.0
